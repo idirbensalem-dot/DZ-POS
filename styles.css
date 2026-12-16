@@ -332,6 +332,19 @@ html[dir='rtl'] .hero h1 {
   font-size: 0.9375rem;
 }
 
+.note.zip {
+  margin-block-start: 0.25rem;
+}
+
+/* Assez haut pour le doigt, sans écarter les lignes. */
+.note.zip a {
+  display: inline-block;
+  padding-block: 0.6rem;
+  color: inherit;
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
 /* L'écran du logiciel dépasse sous le bandeau vert : il est posé sur la page. */
 .devices {
   position: relative;
