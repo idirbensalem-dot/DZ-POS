@@ -1,0 +1,878 @@
+@font-face {
+  font-family: 'Plus Jakarta Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(polices/plus-jakarta-sans-latin-ext-wght-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(polices/plus-jakarta-sans-latin-wght-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url(polices/inter-latin-ext-wght-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url(polices/inter-latin-wght-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(polices/ibm-plex-sans-arabic-arabic-400-normal.woff2) format('woff2');
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(polices/ibm-plex-sans-arabic-arabic-600-normal.woff2) format('woff2');
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(polices/ibm-plex-sans-arabic-arabic-700-normal.woff2) format('woff2');
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;
+}
+
+/* Page web de DZ-POS. Couleurs et polices du logiciel ; propriétés logiques partout, la même
+   mise en page sert l'arabe de droite à gauche. Le ticket des caractéristiques est la seule
+   pièce voyante : le reste est volontairement sobre. */
+
+:root {
+  --vert: #047857;
+  --vert-clair: #d1fae5;
+  --nuit: #022c22;
+  --encre: #0f1f1a;
+  --encre-2: #465650;
+  --comptoir: #e9f0ed;
+  --filet: #cfdbd6;
+  --titre: 'Plus Jakarta Sans Variable', 'IBM Plex Sans Arabic', sans-serif;
+  --texte: 'Inter Variable', 'IBM Plex Sans Arabic', sans-serif;
+  --marge: clamp(1.25rem, 5vw, 4rem);
+  --large: 76rem;
+  --vide: clamp(4rem, 9vw, 7.5rem);
+  color-scheme: light;
+}
+
+html[dir='rtl'] {
+  --titre: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans Variable', sans-serif;
+  --texte: 'IBM Plex Sans Arabic', 'Inter Variable', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--encre);
+  font: 400 1.0625rem/1.6 var(--texte);
+}
+
+html[dir='rtl'] body {
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--titre);
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 1.3rem + 1.9vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.022em;
+}
+
+h3 {
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+html[dir='rtl'] :is(h1, h2, h3) {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+img,
+svg {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: 2;
+  padding: 0.75rem 1.25rem;
+  background: #fff;
+  transform: translateY(-110%);
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.wrap {
+  max-width: calc(var(--large) + 2 * var(--marge));
+  margin-inline: auto;
+  padding-inline: var(--marge);
+}
+
+.band {
+  padding-block: var(--vide);
+}
+
+/* ---------- Langues ---------- */
+
+.languages {
+  background: var(--nuit);
+  color: #fff;
+}
+
+.languages ul {
+  display: flex;
+  gap: 0.25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-inline: -0.75rem;
+}
+
+.languages a {
+  display: block;
+  padding: 0.7rem 0.75rem;
+  color: #c9dcd5;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.languages a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.languages a[aria-current] {
+  color: #fff;
+  font-weight: 650;
+  box-shadow: inset 0 -3px #10b981;
+}
+
+.languages a:focus-visible {
+  outline-offset: -3px;
+}
+
+/* ---------- Accueil ---------- */
+
+.hero {
+  background: var(--vert);
+  color: #fff;
+}
+
+.hero .wrap {
+  display: grid;
+  gap: 1.25rem;
+  padding-block-start: 1.75rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font: 800 1.375rem/1 var(--titre);
+}
+
+.brand svg {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.hero h1 {
+  margin-block-start: clamp(1.75rem, 4vw, 3rem);
+  font-size: clamp(2.375rem, 1.5rem + 3.9vw, 4.25rem);
+  font-weight: 750;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+html[dir='rtl'] .hero h1 {
+  font-size: clamp(2.25rem, 1.5rem + 3vw, 3.625rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero .lead {
+  max-width: 34rem;
+  font-size: 1.1875rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block-start: 2rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 3.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  font: 700 1.0625rem/1.25 var(--titre);
+  text-decoration: none;
+}
+
+.button svg {
+  flex: none;
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+.button.white {
+  background: #fff;
+  color: #065f46;
+}
+
+.button.white:hover {
+  background: var(--vert-clair);
+}
+
+.button.line {
+  border-color: rgb(255 255 255 / 0.65);
+  color: #fff;
+}
+
+.button.line:hover {
+  border-color: #fff;
+  background: rgb(255 255 255 / 0.12);
+}
+
+.button.green {
+  background: var(--vert);
+  color: #fff;
+}
+
+.button.green:hover {
+  background: #065f46;
+}
+
+.note {
+  margin-block-start: 1rem;
+  font-size: 0.9375rem;
+}
+
+/* L'écran du logiciel dépasse sous le bandeau vert : il est posé sur la page. */
+.devices {
+  position: relative;
+  margin-block-start: 1.25rem;
+  margin-block-end: -2.5rem;
+  padding-block-end: 1.5rem;
+}
+
+.screen {
+  border: 0.5rem solid var(--nuit);
+  border-radius: 1rem;
+  background: var(--nuit);
+  overflow: hidden;
+}
+
+.phone {
+  border: 0.3rem solid var(--nuit);
+  border-radius: 1.15rem;
+  background: var(--nuit);
+  overflow: hidden;
+}
+
+.devices .phone {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 0.75rem;
+  width: 25%;
+}
+
+/* ---------- Points forts ---------- */
+
+.functions {
+  padding-block-start: 0;
+}
+
+.strengths {
+  display: grid;
+  gap: 2rem 3rem;
+}
+
+.strengths p {
+  margin-block-start: 0.35rem;
+  color: var(--encre-2);
+}
+
+/* ---------- Fonctionnalités ---------- */
+
+.features {
+  display: grid;
+  gap: 3.5rem;
+  margin-block-start: 2.5rem;
+}
+
+.feature {
+  display: grid;
+  gap: 1rem;
+}
+
+.feature h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.feature h3 svg {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--vert);
+}
+
+.feature ul {
+  margin-block-start: 0.625rem;
+}
+
+.dashes li {
+  position: relative;
+  padding-inline-start: 1.25rem;
+}
+
+.dashes li::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 0.72em;
+  inset-inline-start: 0;
+  width: 0.625rem;
+  height: 2px;
+  background: var(--vert);
+}
+
+.feature .screen {
+  border-width: 0.375rem;
+}
+
+.pair {
+  display: flex;
+  justify-content: center;
+  gap: clamp(1rem, 4vw, 2.5rem);
+  padding: 1.5rem 1rem 0;
+  border-radius: 1rem;
+  background: var(--comptoir);
+}
+
+.pair .phone {
+  width: min(46%, 15rem);
+  border-block-end: 0;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.features.menu {
+  grid-template-columns: minmax(17rem, 21rem) minmax(0, 1fr);
+  grid-template-rows: repeat(6, auto) 1fr;
+  gap: 0 3rem;
+}
+
+.menu .feature {
+  display: contents;
+}
+
+.menu .feature-text {
+  grid-column: 1;
+}
+
+.menu figure {
+  grid-column: 2;
+  grid-row: 1 / -1;
+  visibility: hidden;
+}
+
+.menu .open figure {
+  visibility: visible;
+}
+
+.menu h3 {
+  display: block;
+}
+
+.menu button {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: none;
+  color: var(--encre);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background: #f3f7f5;
+}
+
+.menu .open button {
+  background: var(--vert-clair);
+  color: #065f46;
+}
+
+.menu .feature ul {
+  display: none;
+}
+
+.menu .open ul {
+  display: block;
+  margin: 0;
+  padding: 0.75rem 1rem 1.25rem 1rem;
+}
+
+/* ---------- Le ticket ---------- */
+
+.counter {
+  background: var(--comptoir);
+}
+
+.specs {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.specs .button {
+  margin-block-start: 1.75rem;
+}
+
+.printer {
+  position: relative;
+  width: min(100%, 38rem);
+  margin-inline: auto;
+}
+
+/* La fente de l'imprimante. */
+.printer::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  inset-block-start: 0;
+  inset-inline: -0.75rem;
+  height: 0.875rem;
+  border-radius: 0.5rem;
+  background: var(--nuit);
+}
+
+.paper {
+  overflow: hidden;
+  margin-block-start: 0.4375rem;
+  padding-inline: 0.25rem;
+  filter: drop-shadow(0 0.375rem 0.75rem rgb(2 44 34 / 0.16));
+}
+
+.ticket {
+  padding: 2.5rem clamp(1rem, 5vw, 2rem) 3rem;
+  background: #fff;
+  font-size: 0.9688rem;
+  line-height: 1.45;
+  /* Bord dentelé, comme un ticket coupé. */
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% /
+    1rem 100%;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 1rem 100%;
+}
+
+html[dir='rtl'] .ticket {
+  font-size: 1.0313rem;
+  line-height: 1.6;
+}
+
+.ticket header {
+  text-align: center;
+}
+
+.ticket .shop {
+  font: 800 2rem/1.1 var(--titre);
+  letter-spacing: -0.02em;
+}
+
+.ticket h3 {
+  margin-block: 1.25rem 0.5rem;
+  padding-block-start: 1.25rem;
+  border-block-start: 2px dashed var(--encre);
+  font-size: 1.0625rem;
+}
+
+.ticket dl {
+  display: grid;
+  grid-template-columns: fit-content(42%) minmax(0, 1fr);
+  gap: 0.4rem 1.25rem;
+}
+
+.ticket dt {
+  color: var(--encre-2);
+}
+
+.ticket dd {
+  font-weight: 550;
+  text-align: end;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+html[dir='rtl'] .ticket dd {
+  font-weight: 600;
+}
+
+.ticket footer {
+  margin-block-start: 1.5rem;
+  padding-block-start: 1.5rem;
+  border-block-start: 2px dashed var(--encre);
+  text-align: center;
+}
+
+.ticket .barcode {
+  width: min(100%, 20.875rem);
+  height: 4rem;
+  margin-inline: auto;
+}
+
+.ticket footer p {
+  margin-block-start: 0.5rem;
+  font-weight: 600;
+}
+
+.printer.ready .ticket {
+  transform: translateY(-34rem);
+}
+
+.printer.print .ticket {
+  transform: none;
+  transition: transform 1.7s steps(26, end);
+}
+
+/* ---------- Démonstration, version complète, installation ---------- */
+
+.versions {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.versions ul {
+  margin-block-start: 1rem;
+}
+
+.versions li {
+  display: flex;
+  gap: 0.75rem;
+  padding-block: 0.3rem;
+}
+
+.versions li svg {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-block-start: 0.2em;
+  color: var(--vert);
+}
+
+.versions h2 {
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+}
+
+.versions .full {
+  padding-block-start: 2.5rem;
+  border-block-start: 1px solid var(--filet);
+}
+
+.install {
+  display: grid;
+  gap: 2rem;
+  margin-block-start: var(--vide);
+}
+
+.steps {
+  counter-reset: step;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--vert-clair);
+  color: #065f46;
+  font: 700 1rem/1 var(--titre);
+}
+
+.steps div {
+  padding-block-start: 0.2rem;
+  overflow-wrap: anywhere;
+}
+
+code {
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ext {
+  font-weight: 600;
+}
+
+/* ---------- Contact ---------- */
+
+.contact {
+  background: var(--nuit);
+  color: #fff;
+}
+
+.contact .wrap {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.contact .lead {
+  max-width: 40rem;
+  text-wrap: balance;
+  margin-block-start: 1rem;
+  color: #d5e5df;
+}
+
+.number {
+  display: block;
+  width: fit-content;
+  margin-block-start: 1.5rem;
+  font: 750 clamp(1.625rem, 1.1rem + 2.4vw, 2.5rem) / 1.2 var(--titre);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.number:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.contact .button {
+  margin-block-start: 1.5rem;
+}
+
+.qr {
+  display: none;
+  width: 13rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.qr svg {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Écrans larges ---------- */
+
+@media (min-width: 40rem) {
+  .strengths {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .versions {
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+
+  .versions .full {
+    padding-block-start: 0;
+    padding-inline-start: 3rem;
+    border-block-start: 0;
+    border-inline-start: 1px solid var(--filet);
+  }
+
+  .versions > div:first-child {
+    padding-inline-end: 3rem;
+  }
+
+  .qr {
+    display: block;
+  }
+
+  .contact .wrap {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+
+@media (min-width: 60rem) {
+  .hero .wrap {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 2.5rem 4rem;
+  }
+
+  .hero-head {
+    grid-column: 1 / -1;
+  }
+
+  .hero-text {
+    padding-block-end: 4.5rem;
+  }
+
+  .hero .button {
+    width: 100%;
+    max-width: 22rem;
+  }
+
+  .devices {
+    margin-block: 0.5rem -4rem;
+  }
+
+  .devices .phone {
+    inset-inline-end: -1.25rem;
+    width: 22%;
+  }
+
+  .after-hero {
+    padding-block-start: calc(var(--vide) + 2rem);
+  }
+
+  .strengths {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem 4rem;
+  }
+
+  .specs {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 38rem);
+    gap: 4rem;
+  }
+
+  .ticket {
+    padding-inline: 2.75rem;
+  }
+
+  .specs-title {
+    position: sticky;
+    inset-block-start: 3rem;
+    align-self: start;
+  }
+
+  .install {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    gap: 5rem;
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .button {
+    width: 100%;
+  }
+
+  /* Sur téléphone, écrire sur WhatsApp passe avant l'installateur, réservé au PC. */
+  .hero .whatsapp {
+    order: -1;
+  }
+
+  .hero .button.whatsapp {
+    border-color: transparent;
+    background: #fff;
+    color: #065f46;
+  }
+
+  .hero .button.white {
+    border-color: rgb(255 255 255 / 0.65);
+    background: none;
+    color: #fff;
+  }
+}
+
+@media print {
+  .languages,
+  .actions,
+  .contact .button {
+    display: none;
+  }
+}
